@@ -1,3 +1,3 @@
 ## Eclipse-GN
 
-Hello. The project is an early alpha, and we are considering if it is worth reimplementing with XText. If you have some experience with it and wish to contribute - please contact apavlov_(at)_chromium_org.
+Hello. The project is no longer maintained. If you consider it useful, feel free to fork it and adjust as you see fit.
